@@ -384,5 +384,7 @@
   "downloadManually": "Download manually",
   "gameServerPortEqualsBackendPort": "The game server port cannot be {backendPort} as its reserved for the backend",
   "gameServer": "game server",
-  "client": "client"
+  "client": "client",
+  "sortBy": "Sort by: ",
+  "filterBy": "Filter by: "
 }

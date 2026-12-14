@@ -81,21 +81,21 @@ InfoBarEntry? onBackendResult(AuthBackendType type, AuthBackendResult event) {
       );
     case AuthBackendResultType.startPingingRemote:
       return showRebootInfoBar(
-          translations.pingingServer(AuthBackendType.remote.name),
+          translations.pingingServer(_backendTypeLabel(AuthBackendType.remote)),
           severity: InfoBarSeverity.info,
           loading: true,
           duration: null
       );
     case AuthBackendResultType.startPingingLocal:
       return showRebootInfoBar(
-          translations.pingingServer(type.name),
+          translations.pingingServer(_backendTypeLabel(type)),
           severity: InfoBarSeverity.info,
           loading: true,
           duration: null
       );
     case AuthBackendResultType.startPingError:
       return showRebootInfoBar(
-          translations.pingError(type.name),
+          translations.pingError(_backendTypeLabel(type)),
           severity: InfoBarSeverity.error
       );
     case AuthBackendResultType.startedImplementation:
@@ -114,3 +114,7 @@ void onBackendError(Object error) {
         )
     );
 }
+
+String _backendTypeLabel(AuthBackendType type) => type == AuthBackendType.embedded ? translations.embedded
+    : type == AuthBackendType.remote ? translations.remote
+    : translations.local;

@@ -150,7 +150,7 @@ class _BrowsePageState extends AbstractPageState<BrowsePage> {
       ),
       const SizedBox(width: 4.0),
       Text(
-        "Sort by: ",
+        translations.sortBy,
         style: TextStyle(
             color: FluentTheme.of(context).resources.textFillColorDisabled
         ),
@@ -184,7 +184,7 @@ class _BrowsePageState extends AbstractPageState<BrowsePage> {
         ),
         const SizedBox(width: 4.0),
         Text(
-          "Filter by: ",
+          translations.filterBy,
           style: TextStyle(
               color: FluentTheme.of(context).resources.textFillColorDisabled
           ),
